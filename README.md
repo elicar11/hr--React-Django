@@ -12,9 +12,9 @@ HR est une application web bilingue de gestion des ressources humaines, bâtie a
 
 Interface néo-brutaliste noir et blanc, sélecteur FR | EN. Modules : authentification, tableau de bord, employés (photos, historique, import/export CSV), départements et postes, contrats, présences (pointage, corrections, horaires, jours fériés), congés (types, soldes, demandes, calendrier), paie et bulletins de démonstration, utilisateurs, audit et espace employé.
 
-### Captures d’écran
+> Projet réalisé dans le cadre du cours **Python**.
 
-`docs/screenshots/landing_page.png`, 
+![Aperçu du site HR](docs/screenshots/landing_page.png)
 
 ## Stack technique
 
